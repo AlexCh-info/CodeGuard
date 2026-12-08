@@ -5,8 +5,8 @@
 **Дата:** 26 ноября 2026 г.
 
 **Связанные документы:**
-- [Product Vision](../product/vision.md)
-- [Product Requirements](../product/requirements.md)
+- [Product Vision](../vision.md)
+- [Product Requirements](../requirements.md)
 
 ---
 
