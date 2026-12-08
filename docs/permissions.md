@@ -6,10 +6,10 @@
 
 **Связанные документы:**
 
-- [Product Vision](../product/vision.md)
-- [Product Requirements](../product/requirements.md)
-- [Threat Model](threat-model.md)
-- [Trust Boundaries](trust-boundaries.md)
+- [Product Vision](vision.md)
+- [Product Requirements](requirements.md)
+- [Threat Model](security/threat-model.md)
+- Trust Boundaries (документ запланирован)
 
 ---
 
